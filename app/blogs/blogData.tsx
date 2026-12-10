@@ -15990,6 +15990,154 @@ const blogData = [
       },
     ],
   },
+  // 26
+  {
+  id: 27,
+  metaTitle: "PM Surya Ghar Application Alert: Why Your Solar Application Could Be Archived",
+  metaDescription: "Applied for PM Surya Ghar rooftop solar? Understand the new application archiving rules, vendor selection deadlines and installation timelines.",
+  title: "PM Surya Ghar Application Alert: Why Your Rooftop Solar Application Could Be Archived",
+  url: "pm-surya-ghar-rooftop-solar-application-archiving",
+  summary: "The government has introduced new timelines for inactive PM Surya Ghar applications. Understand when applications may be archived, what homeowners should do and how to avoid delays in rooftop solar installation.",
+  image: "/images/pm-surya-ghar-application-archiving.webp",
+  alt: "Indian homeowner discussing a rooftop solar installation with a solar professional outside a modern home",
+  category: "Solar Subsidy",
+  date: "December 9, 2026",
+  fullContent: [
+    {
+      type: "paragraph",
+      text: (<>Have you applied for rooftop solar under the <strong>PM Surya Ghar: Muft Bijli Yojana</strong> but haven't completed the installation yet? There is an important update you should know. The Ministry of New and Renewable Energy (MNRE) has introduced new timelines for processing inactive applications. Certain applications that remain pending for too long may now be archived from the national portal.</>)
+    },
+    {
+      type: "paragraph",
+      text: (<>This does not mean every pending application will be cancelled. However, homeowners who have not selected a vendor or completed their installation within the prescribed timelines should check their application status and take action.</>)
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "What Is the New PM Surya Ghar Application Rule?"
+    },
+    {
+      type: "paragraph",
+      text: (<>According to the MNRE Office Memorandum dated November 23, 2026, the government has introduced phased archiving for certain inactive applications under the scheme.</>)
+    },
+    {
+      type: "paragraph",
+      text: (<>The new rules apply to applications under the non-ULA category where the applicant is not availing a bank loan through the JanSamarth Portal.</>)
+    },
+    {
+      type: "table",
+      headers: ["Application Stage", "Prescribed Timeline"],
+      rows: [
+        ["Vendor selection", "Within 15 days of application submission"],
+        ["Installation completion", "Within 45 days of vendor selection"],
+        ["First archiving exercise", "November 30, 2026"],
+        ["Further archiving dates", "December 10, 20 and 30, 2026"]
+      ]
+    },
+    {
+      type: "paragraph",
+      text: (<>Applications that remain pending beyond these timelines may be archived during the scheduled review exercises. The portal will use the latest application status to identify eligible inactive applications.</>)
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "What Happens If Your Application Is Archived?"
+    },
+    {
+      type: "paragraph",
+      text: (<>If your application is archived, you are allowed to submit a new application. However, the new submission will be treated as a fresh application. Your previous application date will not carry forward for further processing.</>)
+    },
+    {
+      type: "paragraph",
+      text: (<>This is why it is important to monitor your application instead of assuming that it will remain active indefinitely.</>)
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Why Should Homeowners Complete Installation Early?"
+    },
+    {
+      type: "paragraph",
+      text: (<>The PM Surya Ghar scheme has an implementation timeline ending on March 31, 2027. According to the MNRE memorandum, eligible installations and their completion details must be submitted on the national portal by this date to qualify for Central Financial Assistance.</>)
+    },
+    {
+      type: "paragraph",
+      text: (<>The government has also stated that submission of installation completion details will not be allowed on the national portal from April 1, 2027, under the current timeline. Homeowners should therefore avoid unnecessary delays.</>)
+    },
+    {
+      type: "image",
+      path: "/images/pm-surya-ghar-rooftop-installation.webp",
+      alt: "Professional solar technicians installing rooftop solar panels on a residential house in Tamil Nadu"
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "What Should You Do If You Have Already Applied?"
+    },
+    {
+      type: "list",
+      items: [
+        "Check your PM Surya Ghar application status on the official national portal.",
+        "If vendor selection is pending, complete the selection process within the prescribed timeline.",
+        "If a vendor has already been selected, follow up on the installation progress.",
+        "Make sure the installation completion details are submitted on the portal.",
+        "Keep your application details and required documents ready.",
+        "Avoid waiting until the final deadline to complete the process."
+      ]
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Does This Rule Affect Every PM Surya Ghar Applicant?"
+    },
+    {
+      type: "paragraph",
+      text: (<>No. The archiving procedure described in the MNRE memorandum specifically covers non-ULA applications where the applicant is not availing a bank loan through the JanSamarth Portal. Applicants under other categories should check the applicable instructions and their portal status rather than assuming that the same archiving timelines apply to them.</>)
+    },
+    {
+      type: "heading",
+      level: 2,
+      text: "Final Thoughts"
+    },
+    {
+      type: "paragraph",
+      text: (<>Rooftop solar can help households reduce their dependence on grid electricity and manage their electricity expenses. But completing the application, vendor selection and installation process on time is equally important.</>)
+    },
+    {
+      type: "paragraph",
+      text: (<>If you have already applied under PM Surya Ghar, check your application status today. A small delay in taking action could mean having to submit a fresh application if your existing one is archived.</>)
+    },
+    {
+      type: "paragraph",
+      text: (<>At Fuji Solar, we believe homeowners should understand the installation process, available benefits and important scheme updates before investing in rooftop solar.</>)
+    },
+    {
+      type: "faq",
+      content: [
+        {
+          question: "Will my PM Surya Ghar application be cancelled if I don't select a vendor within 15 days?",
+          answer: "For applications covered by the new archiving procedure, vendor selection not completed within 15 days may result in the application being archived during a scheduled review."
+        },
+        {
+          question: "What happens if my solar application is archived?",
+          answer: "You can submit a fresh application. However, it will be treated as a new application, and the previous application date will not carry forward."
+        },
+        {
+          question: "Does the 45-day installation timeline apply to every applicant?",
+          answer: "The 45-day timeline is part of the archiving procedure for the specified non-ULA, non-JanSamarth-loan category. Check the latest official instructions for your application category."
+        },
+        {
+          question: "What is the last date for completing installation under the current scheme timeline?",
+          answer: "The MNRE memorandum states that eligible installations and completion details must be submitted on the national portal by March 31, 2027, under the current scheme timeline."
+        },
+        {
+          question: "Where can I check my PM Surya Ghar application status?",
+          answer: "You can check your application through the official PM Surya Ghar national portal using your registered details."
+        }
+      ]
+    }
+  ]
+}
 ];
 
 // use 16th blog for reference
